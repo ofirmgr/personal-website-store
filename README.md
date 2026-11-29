@@ -9,4 +9,4 @@ OMG i did so much. i added the forms i styled them and then i did the products p
 <img width="2874" height="1440" alt="image" src="https://github.com/user-attachments/assets/7187a6c8-cfba-419e-bb5d-81dff921eaf1" />
 so after 5 hours of work and fighting with my code i finished all of it i found the logo and than let ai do the color thing and than i cleared the bg of it and inserted it into the website. i created the about me page too and it was nightmare the photos changed olaces everything wasnt alighned and it took me a while to fix it and thats it.
 <img width="2828" height="1442" alt="image" src="https://github.com/user-attachments/assets/c1635661-c379-40df-958b-6d0fda4d11c3" />
-
+i am tired.
